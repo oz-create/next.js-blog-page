@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Next.js 14 ile Başlarken",
+    "slug": "nextjs-14-ile-baslarken",
+    "excerpt": "Next.js’in yeni App Router yapısını öğreniyoruz.",
+    "content": "Bu yazıda Next.js 14’ün App Router mimarisini detaylıca inceleyeceğiz...",
+    "date": "2025-09-01"
+  },
+  {
+    "id": 2,
+    "title": "React Server Components Nedir?",
+    "slug": "react-server-components-nedir",
+    "excerpt": "Server Components, modern React dünyasının en önemli yeniliklerinden biri.",
+    "content": "Server Components, client tarafında gereksiz kodu azaltarak performansı artırır...",
+    "date": "2025-09-03"
+  }
+]
